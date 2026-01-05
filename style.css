@@ -1,0 +1,111 @@
+/* إعدادات عامة */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background: #000;
+    /* خلفية سودا */
+    color: #fff;
+    /* كلام أبيض */
+}
+
+/* الهيدر */
+header {
+    background: #1e90ff;
+    color: white;
+    padding: 50px 20px;
+}
+
+/* الأقسام */
+section {
+    padding: 40px 20px;
+    background: #111;
+    /* قسم أغمق */
+    margin-bottom: 10px;
+}
+
+/* العناوين */
+h1 {
+    font-size: 48px;
+}
+
+h2 {
+    font-size: 36px;
+}
+
+p {
+    font-size: 22px;
+}
+
+/* قائمة الخدمات */
+ul {
+    padding: 0;
+}
+
+ul li {
+    font-size: 32px;
+    /* كبير وواضح */
+    margin: 15px 0;
+    font-weight: bold;
+    list-style-type: none;
+}
+
+ul li::before {
+    content: "✔️";
+    margin-right: 10px;
+}
+
+/* زرار */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 25px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 22px;
+}
+
+/* زر واتساب ثابت */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: white;
+    font-size: 40px;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive للموبايل */
+@media (max-width: 600px) {
+    header {
+        padding: 30px 10px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    ul li {
+        font-size: 24px;
+    }
+
+    .btn {
+        font-size: 18px;
+        padding: 10px 20px;
+    }
+}
